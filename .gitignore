@@ -1,0 +1,9 @@
+/run/
+*.exe
+*.obj
+*.o
+*.pdb
+*.txt
+!demo/*.txt
+.vs/
+.vscode/
